@@ -141,7 +141,7 @@ npm run type-check   # Run TypeScript checks
 - Row-Level Security (RLS) enabled on all tables
 - Server-side date validation to prevent manipulation
 - Input validation on all forms
-- Protected routes via middleware
+- Protected        routes via middleware
 
 ## License
 
